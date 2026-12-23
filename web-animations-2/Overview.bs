@@ -1765,7 +1765,7 @@ flag</a> (to accommodate the effect playback rate):
 
 >     1.  If <em>either</em> the <var>current direction</var> is <span
 >         class="prop-value">forwards</span> or the
->         [=animation effect/playback rate=] &ge; 0
+>         [=animation effect/playback rate=] &lt; 0
 >         (but <em>not</em> when both conditions are true),
 >         let <var>going forwards</var> be true, otherwise it is false.
 
