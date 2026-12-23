@@ -636,8 +636,9 @@ The <code>FontFaceSet</code> Interface</h2>
 				its {{[[LoadedFonts]]}} list,
 				and its {{[[FailedFonts]]}} list.
 			2. If the {{FontFaceSet}}’s {{[[LoadingFonts]]}} list is non-empty,
-				remove all items from it,
-				then <a>switch the FontFaceSet to loaded</a>.
+				remove all non-<a>CSS-connected</a> items from it.
+				If the list is now empty,
+				<a>switch the FontFaceSet to loaded</a>.
 
 		<wpt>
 			fontfaceset-clear-css-connected-2.html
