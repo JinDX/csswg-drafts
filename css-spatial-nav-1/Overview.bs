@@ -485,8 +485,8 @@ dictionary FocusableAreasOption {
 };
 
 dictionary SpatialNavigationSearchOptions {
-    sequence&lt;Node>? candidates;
-    Node? container;
+    sequence&lt;Node>? candidates = null;
+    Node? container = null;
 };
 
 partial interface Element {
@@ -557,7 +557,7 @@ the user agent must run the steps described below:
 </div>
 
 <div algorithm="spatialNavigationSearch steps">
-:   <dfn method for=Element lt="spatialNavigationSearch(options)">spatialNavigationSearch(<var>dir</var>, <var>options</var>)</dfn>
+:   <dfn method for=Element lt="spatialNavigationSearch(dir, options)">spatialNavigationSearch(<var>dir</var>, <var>options</var>)</dfn>
 ::
     1. Let <var>direction</var> be the value of <var>dir</var>.
     2. Let <var>container</var> be
