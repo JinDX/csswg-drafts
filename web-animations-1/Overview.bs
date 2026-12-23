@@ -1798,7 +1798,7 @@ Waiting for the associated effect</h4>
                 use the result of
                 [=animation time to origin-relative time|converting=]
                 |animation|'s [=associated effect end=]
-                to an origin-relative time.
+                to an origin-relative time for |animation|.
 
                 Otherwise,
                 [=queue a task=] to [=dispatch=] |finishEvent| at |animation|.
@@ -2461,17 +2461,17 @@ Waiting for the associated effect</h4>
 
   <div algorithm>
     To <dfn lt="animation time to origin-relative time">convert
-    a timeline time to an origin-relative time</dfn>
-    a [=time value=], |time|, that is expressed in the same scale
-    as the [=time values=] of a [=timeline=], <var ignore>timeline</var>,
+    an animation time to an origin-relative time</dfn>,
+    given an animation, |animation|, and a [=time value=], |time|,
+    relative to its [=start time=],
     perform the following steps:
 
     1. Let |timeline time| be the result of
         [=animation time to timeline time|converting=] |time|
-        from an animation time to a timeline time.
+        from an animation time to a timeline time for |animation|.
 
     1. If |timeline time| is [=unresolved=],
-         return |time|.
+         return |timeline time|.
 
     1. If |animation| is not associated with a [=timeline=],
          return an [=unresolved=] time value.
