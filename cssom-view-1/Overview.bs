@@ -1543,7 +1543,7 @@ The <dfn method for=Element lt="scroll(options)|scroll(x, y)">scroll()</dfn> met
 1. If <var>window</var> is null, return [=a promise resolved with=] a [=non-interrupted scroll result=] and abort the remaining steps.
 1. If the element is the [=root element=] and <var>document</var> is in <a>quirks mode</a>, return [=a promise resolved with=] a [=non-interrupted scroll result=] and abort the remaining steps.
 1. If the element is the [=root element=], return the {{Promise}} returned by {{Window/scroll()}} on <var>window</var> after the method is invoked with
-    {{Window/scrollX}} on <var>window</var> as first argument and <var>y</var> as second argument, and abort the remaining steps.
+    <var>options</var> as the only argument, and abort the remaining steps.
 1. If the element is <a>the <code>body</code> element</a>,
     <var>document</var> is in <a>quirks mode</a>,
     and the element is not <a>potentially scrollable</a> in either axis,
