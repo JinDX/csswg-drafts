@@ -7202,7 +7202,9 @@ Sample Pseudocode for the EdgeSeeker Gamut Mapping</h4>
 	<li>return 2 × |d| / (|b| + sqrt(|disc|))</li>
 </ol>
 
-	Note: When the absolute value of the curvature is 1 or more,
+	Note: When the absolute value of the curvature is 1,
+	the arc has a vertical tangent at one endpoint.
+	When the absolute value is greater than 1,
 	the arc overhangs x = 0 or x = 1
 	and the chroma is no longer a single-valued function of |x|.
 	The lookup tables for typical RGB display color spaces
