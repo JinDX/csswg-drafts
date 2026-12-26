@@ -1470,7 +1470,7 @@ Stroke Paint {#stroke-paint}
 				1. Let |dash| be the shape that includes,
 					for all distances between |start| and |end| along the |subpath|,
 					all points that lie on the line perpendicular to the |subpath| at that distance
-					and which are within distance stroke-width
+					and which are within distance 'stroke-width' / 2
 					of the point on the |subpath| at that position.
 				2. Set |dash| to be the union of |dash| and the starting <a>cap shape</a> for the subpath at position |start|.
 				3. Set |dash| to be the union of |dash| and the ending <a>cap shape</a> for the subpath at position |end|.
@@ -1529,7 +1529,7 @@ Stroke Paint {#stroke-paint}
 		1. If 'stroke-linecap' is ''butt'', then return an empty shape.
 		2. Otherwise, if 'stroke-linecap' is ''stroke-linecap/round'', then:
 			1. If this is a starting cap,
-				then return a semicircle of radius 'stroke-width'
+				then return a semicircle of diameter 'stroke-width'
 				positioned such that:
 
 				* Its straight edge is parallel to
@@ -1541,7 +1541,7 @@ Stroke Paint {#stroke-paint}
 					is the same as the direction of the subpath
 					at distance |position| along it.
 			2. Otherwise, this is an ending cap.
-				Return a semicircle of radius stroke-width
+				Return a semicircle of diameter 'stroke-width'
 				positioned such that:
 
 					* Its straight edge is parallel to
@@ -1625,7 +1625,7 @@ Stroke Paint {#stroke-paint}
 			|P|, |P<sub>1</sub>| and |P<sub>2</sub>|.
 		9. If 'stroke-linejoin' is ''stroke-linejoin/round'',
 			then return the union of |bevel|
-			and a circular sector of radius 'stroke-width',
+			and a circular sector of diameter 'stroke-width',
 			centered on |P|,
 			and which has |P<sub>1</sub>| and |P<sub>2</sub>| as the two endpoints of the arc.
 		10. If 'stroke-linejoin' is ''arcs'',
