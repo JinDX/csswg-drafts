@@ -1262,7 +1262,7 @@ if (scale[1])
 angle = atan2(row0y, row0x);
 
 if (angle)
-    // Rotate(-angle) = [cos(angle), sin(angle), -sin(angle), cos(angle)]
+    // Rotate(-angle) = [cos(angle), -sin(angle), sin(angle), cos(angle)]
     //                = [row0x, -row0y, row0y, row0x]
     // Thanks to the normalization above.
     double sn = -row0y
@@ -1271,10 +1271,10 @@ if (angle)
     double m12 = row0y
     double m21 = row1x
     double m22 = row1y
-    row0x = cs * m11 + sn * m21
-    row0y = cs * m12 + sn * m22
-    row1x = -sn * m11 + cs * m21
-    row1y = -sn * m12 + cs * m22
+    row0x = cs * m11 - sn * m12
+    row0y = sn * m11 + cs * m12
+    row1x = cs * m21 - sn * m22
+    row1y = sn * m21 + cs * m22
 
 m11 = row0x
 m12 = row0y
